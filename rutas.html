@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olympus - Rutas y Regiones</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="header">
+        <div class="logo">
+            <img src="imagenes/logo.png" alt="Logotipo de Olympus, portal de mitología y arqueología de Grecia" class="logo-img">
+            <h1 class="sr-only">Olympus - Rutas y Regiones Arqueológicas</h1>
+        </div>
+        <div class="language-selector" role="group" aria-label="Selector de idioma">
+            <a href="#" class="lang-btn active" aria-current="true" aria-label="Español, idioma actual">ES</a>
+            <span class="lang-divider" aria-hidden="true">|</span>
+            <a href="#" class="lang-btn" lang="en" aria-label="Cambiar idioma a inglés">EN</a>
+        </div>
+    </header>
+
+    <nav class="nav-bar" aria-label="Navegación principal">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="rutas.html" class="active" aria-current="page">Rutas y Regiones</a></li>
+            <li><a href="detalle.html">Detalle del Sitio</a></li>
+        </ul>
+    </nav>
+
+    <main id="contenido-principal" class="main-content">
+        <h2 id="titulo-categorias">Explora por Categorías</h2>
+        <div class="filter-buttons" role="group" aria-label="Filtrar sitios arqueológicos por categoría">
+            <button type="button" class="btn-filter active" aria-pressed="true">Todos</button>
+            <button type="button" class="btn-filter" aria-pressed="false">Templos</button>
+            <button type="button" class="btn-filter" aria-pressed="false">Naturales</button>
+            <button type="button" class="btn-filter" aria-pressed="false">Ruinas</button>
+        </div>
+
+        <section class="grid-cards" aria-labelledby="titulo-categorias">
+            <article class="card">
+                <img src="imagenes/acropolis.jpg" alt="Vista panorámica de las columnas del Partenón en la Acrópolis de Atenas" class="card-img">
+                <h3>Acrópolis de Atenas</h3>
+                <p>El corazón de la antigua Grecia y el templo del Partenón.</p>
+                <a href="detalle.html" class="btn-card" aria-label="Ver detalles de la Acrópolis de Atenas">Ver detalles</a>
+            </article>
+
+            <article class="card">
+                <img src="imagenes/delfos.jpg" alt="Ruinas del Templo de Apolo rodeadas de montañas en el Santuario de Delfos" class="card-img">
+                <h3>Santuario de Delfos</h3>
+                <p>Hogar del famoso oráculo dedicado al dios Apolo.</p>
+                <a href="detalle.html" class="btn-card" aria-label="Ver detalles del Santuario de Delfos">Ver detalles</a>
+            </article>
+
+            <article class="card">
+                <img src="imagenes/olimpia.jpg" alt="Restos arqueológicos del antiguo estadio y santuario de Olimpia" class="card-img">
+                <h3>Sitio de Olimpia</h3>
+                <p>Santuario donde se celebraban los Juegos Olímpicos de la antigüedad.</p>
+                <a href="detalle.html" class="btn-card" aria-label="Ver detalles del Sitio de Olimpia">Ver detalles</a>
+            </article>
+
+            <article class="card">
+                <img src="imagenes/knossos.jpg" alt="Columnas rojas restauradas y arquitectura minoica del Palacio de Knossos" class="card-img">
+                <h3>Palacio de Knossos</h3>
+                <p>El centro de la civilización minoica y el mito del Minotauro.</p>
+                <a href="detalle.html" class="btn-card" aria-label="Ver detalles del Palacio de Knossos">Ver detalles</a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Olympus - Todos los derechos reservados.</p>
+    </footer>
+
+    <footer class="footer">
+        <p>&copy; 2026 Olympus - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
